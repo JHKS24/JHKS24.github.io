@@ -108,6 +108,8 @@ h1 {
 
 .desc { margin: 10px 0 0; max-width: 34rem; }
 
+.nw { white-space: nowrap; }
+
 footer {
   margin-top: 96px;
   font-size: 15px;
